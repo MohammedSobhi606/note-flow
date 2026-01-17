@@ -1,0 +1,60 @@
+import { features } from "../../assets/content";
+
+export default function Features() {
+  return (
+    <section className=" bg-primary-1500 py-28 px-25 flex flex-col bg gap-28">
+      <HeadingFeat />
+      {/*Smart Organization*/}
+      <div className="flex items-center justify-center lg:justify-between flex-wrap lg:flex-nowrap  gap-8 ">
+        {/* image */}
+        <div className="max-w-lg min-w-md">
+          <img
+            src={features.SmartOrganization.imageSrc}
+            alt={features.SmartOrganization.alt}
+            className="object-cover"
+          />
+        </div>
+        {/* content */}
+        <div className="flex flex-col gap-8 text-primary-50 max-w-sm">
+          <h2 className="text-5xl font-semibold">
+            {features.SmartOrganization.heading}
+          </h2>
+          <p className="text-primary-100 ">
+            {features.SmartOrganization.description}
+          </p>
+        </div>
+      </div>
+      {/* Contextual Reminders */}
+      <div className="flex items-center justify-center lg:justify-between flex-wrap lg:flex-nowrap gap-8 ">
+        {/* content */}
+        <div className="flex flex-col gap-8 text-primary-50 max-w-md">
+          <h2 className="text-5xl font-semibold">
+            {features.ContextualReminders.heading}
+          </h2>
+          <p className="text-primary-100 ">
+            {features.ContextualReminders.description}
+          </p>
+        </div>
+        {/* image */}
+        <div className="max-w-lg min-w-md">
+          <img
+            src={features.ContextualReminders.imageSrc}
+            alt={features.SmartOrganization.alt}
+            className="object-cover"
+          />
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function HeadingFeat() {
+  return (
+    <div className="text-4xl font-semibold text-primary-50 text-center ">
+      <h1>All The Tools You Need to </h1>
+      <h1>
+        <span className="text-primary-500">Supercharge </span>Your Note Taking
+      </h1>
+    </div>
+  );
+}
