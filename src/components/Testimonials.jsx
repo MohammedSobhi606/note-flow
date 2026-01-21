@@ -5,36 +5,38 @@ import { Minus, PlusIcon, Star } from "lucide-react";
 export default function Testimonials() {
   const [numberOfTest, setnumberOfTest] = useState(6);
   const limitedTest = testimonials.slice(0, numberOfTest);
-  console.log(numberOfTest);
+
   return (
-    <section className="bg-linear-to-b to-primary-1500 from-primary-1300  py-28 px-25 flex flex-col items-center gap-20">
-      <HeadingTest />
-      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 ">
-        {limitedTest.map((item) => (
-          <TestimonialCard data={item} key={item.id} />
-        ))}
+    <section className="bg-linear-to-b to-primary-1500 from-primary-1300  ">
+      <div className="wrapper flex flex-col items-center gap-20 container mx-auto sectionPadd">
+        <HeadingTest />
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3  gap-6 mask-b-from-60% ">
+          {limitedTest.map((item) => (
+            <TestimonialCard data={item} key={item.id} />
+          ))}
+        </div>
+        {/* SHOW MORE */}
+        <button
+          onClick={() =>
+            setnumberOfTest((prev) =>
+              prev >= testimonials.length ? 6 : testimonials.length
+            )
+          }
+          className="border border-primary-50 rounded-full p-4 text-primary-50 flex items-center gap-2 transition-colors ease-in hover:bg-primary-600 cursor-pointer"
+        >
+          {numberOfTest >= testimonials.length ? (
+            <span className="flex items-center gap-1.5">
+              show less
+              <Minus />
+            </span>
+          ) : (
+            <span className="flex items-center gap-1.5">
+              show more
+              <PlusIcon />
+            </span>
+          )}
+        </button>
       </div>
-      {/* SHOW MORE */}
-      <button
-        onClick={() =>
-          setnumberOfTest((prev) =>
-            prev >= testimonials.length ? 6 : testimonials.length
-          )
-        }
-        className="border border-primary-50 rounded-full p-4 text-primary-50 flex items-center gap-2 transition-colors ease-in hover:bg-primary-600 cursor-pointer"
-      >
-        {numberOfTest >= testimonials.length ? (
-          <div className="flex items-center gap-1.5">
-            show less
-            <Minus />
-          </div>
-        ) : (
-          <div className="flex items-center gap-1.5">
-            show more
-            <PlusIcon />
-          </div>
-        )}
-      </button>
     </section>
   );
 }

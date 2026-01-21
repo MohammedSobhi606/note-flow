@@ -1,28 +1,29 @@
 import React, { useState } from "react";
 import { frequentlyAskedQuestions } from "../../assets/content";
-import { ArrowDownIcon } from "lucide-react";
-
+import { ArrowDownIcon, ChevronDown } from "lucide-react";
 export default function FAQ() {
   const [activeCategory, setactiveCategory] = useState(
     frequentlyAskedQuestions[0].id
   );
 
   return (
-    <section className="bg-linear-to-b from-primary-1500 to-primary-1300  py-28 px-25 flex flex-col items-center gap-20">
-      <HeadingFaq />
-      <QuestionCategoryBills
-        setactiveCategory={setactiveCategory}
-        activeCategory={activeCategory}
-      />
-      <Questions activeCategory={activeCategory} />
+    <section className="bg-linear-to-b from-primary-1500 to-primary-1300  ">
+      <div className="wrapper flex flex-col items-center gap-20 container mx-auto sectionPadd">
+        <HeadingFaq />
+        <QuestionCategoryBills
+          setactiveCategory={setactiveCategory}
+          activeCategory={activeCategory}
+        />
+        <Questions activeCategory={activeCategory} />
+      </div>
     </section>
   );
 }
 
 function HeadingFaq() {
   return (
-    <div className="flex flex-col gap-8 items-center">
-      <h2 className="text-4xl font-semibold text-primary-50 ">
+    <div className="flex flex-col gap-8 items-center text-center">
+      <h2 className="text-3xl md:text-4xl font-semibold text-primary-50 ">
         Frequently Asked Questions
       </h2>
       <div className="subheading text-primary-150 text-sm">
@@ -40,7 +41,7 @@ function HeadingFaq() {
 
 function QuestionCategoryBills({ setactiveCategory, activeCategory }) {
   return (
-    <div className="flex items-center space-x-2 ">
+    <div className="flex items-center flex-wrap  gap-2  ">
       {frequentlyAskedQuestions.map((item) => (
         <button
           key={item.id}
@@ -62,12 +63,12 @@ function Questions({ activeCategory }) {
   ).questions;
   const [activeAnswer, setactiveAnswer] = useState(questions[0].id);
   return (
-    <div className="flex flex-col gap-14 items-start">
+    <div className="flex flex-col  items-center w-full max-w-xl">
       {questions.map((question) => {
         return (
           <div
             onClick={() => setactiveAnswer(question.id)}
-            className="flex flex-col space-y-2 text-primary-50 w-xl cursor-pointer transition-all ease-in  "
+            className="flex flex-col space-y-2 text-primary-50 w-full cursor-pointer transition-all ease-in  "
           >
             {/* QUESTION AND ICONS */}
             <div className="flex items-center justify-between p-2 ">
@@ -76,15 +77,15 @@ function Questions({ activeCategory }) {
                 <question.Icon className="border rounded-sm p-1" />
                 <p>{question.question}</p>
               </div>
-              <ArrowDownIcon
+              <ChevronDown
                 className={`${
-                  question.id == activeAnswer && "rotate-45 "
+                  question.id == activeAnswer && "rotate-180 "
                 } transition-transform ease-in`}
               />
             </div>
 
             <p
-              className={`text-sm ml-10 max-w-md text-primary-200 transition-all ease-in`}
+              className={`text-sm ml-10 max-w-md text-primary-100 transition-all ease-in`}
             >
               {question.id == activeAnswer && question.answer}
             </p>

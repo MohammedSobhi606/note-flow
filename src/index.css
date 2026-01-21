@@ -36,5 +36,5 @@
 }
 
 .sectionPadd {
-  @apply px-25 py-10
+  @apply xl:px-25 py-10 px-2
 }

@@ -4,7 +4,7 @@ export default function SocialProffs() {
   return (
     <div className="flex items-center gap-4 flex-wrap ">
       {/* photos */}
-      <ul className="flex items-center group">
+      <ul className="flex items-center group pl-4">
         {reviews.map((item) => (
           <img
             className="size-12 rounded-full border-primary-100 -ml-2 border group-hover:ml-1 transition-all ease-in-out cursor-pointer hover:scale-150 hover:-translate-y-4"
