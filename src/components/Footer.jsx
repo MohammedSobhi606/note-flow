@@ -5,7 +5,7 @@ import { footerCols } from "../assets/content";
 export default function Footer() {
   return (
     <footer className="bg-linear-to-b from-primary-1500 to-primary-1300  ">
-      <div className="wrapper grid lg:grid-cols-3 gap-8   container mx-auto sectionPadd">
+      <div className="wrapper grid lg:grid-cols-3 gap-8   max-w-7xl mx-auto sectionPadd">
         {/* logo */}
         <div className="lg:col-span-1">
           <a

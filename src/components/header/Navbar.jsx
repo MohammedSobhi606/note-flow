@@ -2,10 +2,11 @@ import { ActivityIcon, MenuIcon, XIcon } from "lucide-react";
 import NavItems from "./NavItems";
 import Actions from "./Actions";
 import MobileNav from "./MobileNav";
-import { useState } from "react";
+import { useContext } from "react";
+import { MobileNavContext } from "../../contexts/mobileMenuContext";
 
 export default function Navbar() {
-  const [IsMobileNavOpen, setIsMobileNavOpen] = useState(false);
+  const { setIsMobileNavOpen, IsMobileNavOpen } = useContext(MobileNavContext);
   return (
     <div className="h-16 bg-transparent flex items-center justify-between">
       {/*  LOGO */}
@@ -23,7 +24,7 @@ export default function Navbar() {
         <NavItems />
       </div>
       <div className="hidden lg:block">
-        <Actions />
+        <Actions setIsMobileNavOpen={setIsMobileNavOpen} />
       </div>
       <button
         onClick={() => {
@@ -33,7 +34,7 @@ export default function Navbar() {
       >
         <MenuIcon className="size-8" />
       </button>
-      {IsMobileNavOpen && <MobileNav setIsMobileNavOpen={setIsMobileNavOpen} />}
+      {IsMobileNavOpen && <MobileNav />}
     </div>
   );
 }

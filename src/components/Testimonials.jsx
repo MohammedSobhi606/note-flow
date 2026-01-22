@@ -8,7 +8,7 @@ export default function Testimonials() {
 
   return (
     <section className="bg-linear-to-b to-primary-1500 from-primary-1300  ">
-      <div className="wrapper flex flex-col items-center gap-20 container mx-auto sectionPadd">
+      <div className="wrapper flex flex-col items-center gap-20 max-w-7xl mx-auto sectionPadd">
         <HeadingTest />
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3  gap-6 mask-b-from-60% ">
           {limitedTest.map((item) => (

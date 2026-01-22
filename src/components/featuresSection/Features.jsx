@@ -20,7 +20,7 @@ export default function Features() {
             <h2 className="text-5xl font-semibold">
               {features.SmartOrganization.heading}
             </h2>
-            <p className="text-primary-100">
+            <p className="text-primary-100 text-xl">
               {features.SmartOrganization.description}
             </p>
           </div>
@@ -32,7 +32,7 @@ export default function Features() {
             <h2 className="text-5xl font-semibold">
               {features.ContextualReminders.heading}
             </h2>
-            <p className="text-primary-100">
+            <p className="text-primary-100 text-xl">
               {features.ContextualReminders.description}
             </p>
           </div>

@@ -73,8 +73,8 @@ function Questions({ activeCategory }) {
             {/* QUESTION AND ICONS */}
             <div className="flex items-center justify-between p-2 ">
               {/* icon + quest */}
-              <div className="flex items-center space-x-3">
-                <question.Icon className="border rounded-sm p-1" />
+              <div className="flex items-center space-x-3 text-xl">
+                <question.Icon className="border rounded-sm p-1 size-8" />
                 <p>{question.question}</p>
               </div>
               <ChevronDown
@@ -85,7 +85,7 @@ function Questions({ activeCategory }) {
             </div>
 
             <p
-              className={`text-sm ml-10 max-w-md text-primary-100 transition-all ease-in`}
+              className={`text-sm ml-16 max-w-md text-primary-900 transition-all ease-in`}
             >
               {question.id == activeAnswer && question.answer}
             </p>
