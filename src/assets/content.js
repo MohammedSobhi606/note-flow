@@ -496,6 +496,6 @@ export {
     testimonials,
     footerCols,
     features,
-    buttonAnimation,
+
     slideIn
 };
