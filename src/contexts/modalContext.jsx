@@ -5,7 +5,7 @@ const ModalContext = createContext({
   setIsModalOpen: () => {},
 });
 
-const ModalProvider = ({ children }) => {
+export const ModalProvider = ({ children }) => {
   const [IsModalOpen, setIsModalOpen] = useState(false);
 
   return (
@@ -14,5 +14,3 @@ const ModalProvider = ({ children }) => {
     </ModalContext.Provider>
   );
 };
-
-export { ModalContext, ModalProvider };

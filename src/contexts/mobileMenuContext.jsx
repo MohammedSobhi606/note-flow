@@ -15,4 +15,4 @@ const MobileNavProvider = ({ children }) => {
   );
 };
 
-export { MobileNavContext, MobileNavProvider };
+export { MobileNavProvider };

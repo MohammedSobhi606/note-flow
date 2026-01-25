@@ -3,7 +3,7 @@ import NavItems from "./NavItems";
 import Actions from "./Actions";
 import MobileNav from "./MobileNav";
 import { useContext } from "react";
-import { MobileNavContext } from "../../contexts/mobileMenuContext";
+import { MobileNavContext } from "../../contexts/MobileMenuContext";
 
 export default function Navbar() {
   const { setIsMobileNavOpen, IsMobileNavOpen } = useContext(MobileNavContext);

@@ -5,7 +5,7 @@ import LoginModal from "../LoginModal";
 import Hero from "./Hero";
 import Navbar from "./Navbar";
 import SocialProffs from "./SocialProffs";
-import { MobileNavProvider } from "../../contexts/mobileMenuContext";
+import { MobileNavProvider } from "../../contexts/MobileMenuContext";
 
 export default function Header() {
   const { IsModalOpen } = useContext(ModalContext);

@@ -2,7 +2,7 @@ import { XIcon } from "lucide-react";
 import NavItems from "./NavItems";
 import Actions from "./Actions";
 import { useContext } from "react";
-import { MobileNavContext } from "../../contexts/mobileMenuContext";
+import { MobileNavContext } from "../../contexts/MobileMenuContext";
 import { motion } from "motion/react";
 export default function MobileNav() {
   const { setIsMobileNavOpen, IsMobileNavOpen } = useContext(MobileNavContext);
