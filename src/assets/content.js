@@ -3,6 +3,32 @@ import SmartOrganizationImage from "../assets/graphics/SmartOrganization.webp";
 import ContextualRemindersImage from "../assets/graphics/ContextualReminders.webp";
 import { ArrowDownToLine, ArrowLeftRight, Building, CircleDollarSign, CircleSlash, Cloud, Combine, IdCardLanyard, IdCardLanyardIcon, Lock, MessageSquare, Mic, NotebookIcon, Search, Slash, Users } from "lucide-react";
 
+// Headshots
+import Headshot1 from "../assets/headshots/img-1.webp";
+import Headshot2 from "../assets/headshots/img-2.webp";
+import Headshot3 from "../assets/headshots/img-3.webp";
+import Headshot4 from "../assets/headshots/img-4.webp";
+import Headshot5 from "../assets/headshots/img-5.webp";
+import Headshot6 from "../assets/headshots/img-6.webp";
+import Headshot7 from "../assets/headshots/img-7.webp";
+import Headshot8 from "../assets/headshots/img-8.webp";
+import Headshot9 from "../assets/headshots/img-9.webp";
+import Headshot10 from "../assets/headshots/img-10.webp";
+import Headshot11 from "../assets/headshots/img-11.webp";
+import Headshot12 from "../assets/headshots/img-12.webp";
+import Headshot13 from "../assets/headshots/img-13.webp";
+import Headshot14 from "../assets/headshots/img-14.webp";
+import Headshot15 from "../assets/headshots/img-15.webp";
+
+// Logos
+import NetflixLogo from "../assets/logos/Netflix.webp";
+import ExxonMobileLogo from "../assets/logos/ExxonMobile.webp";
+import MicrosoftLogo from "../assets/logos/Microsoft.webp";
+import ViceLogo from "../assets/logos/Vice.webp";
+import WalmartLogo from "../assets/logos/Walmart.webp";
+import ChaseLogo from "../assets/logos/Chase.webp";
+import VisaLogo from "../assets/logos/Visa.webp";
+import AmazonLogo from "../assets/logos/Amazon.webp";
 
 const navigationLinks = [
     {
@@ -30,27 +56,27 @@ const navigationLinks = [
 const reviews = [
     {
         id: 1,
-        src: "../assets/headshots/img-11.webp",
+        src: Headshot11,
         alt: "Rachel Foster",
     },
     {
         id: 2,
-        src: "../assets/headshots/img-7.webp",
+        src: Headshot7,
         alt: "Emily Thompson",
     },
     {
         id: 3,
-        src: "../assets/headshots/img-5.webp",
+        src: Headshot5,
         alt: "Daniel Harris",
     },
     {
         id: 4,
-        src: "../assets/headshots/img-9.webp",
+        src: Headshot9,
         alt: "Sarah Lee",
     },
     {
         id: 5,
-        src: "../assets/headshots/img-15.webp",
+        src: Headshot15,
         alt: "Lucas King",
     },
 ];
@@ -58,42 +84,42 @@ const reviews = [
 const logos = [
     {
         id: 1,
-        src: "../assets/logos/Netflix.webp",
+        src: NetflixLogo,
         alt: "Netflix Logo",
     },
     {
         id: 2,
-        src: "../assets/logos/ExxonMobile.webp",
+        src: ExxonMobileLogo,
         alt: "Exxon Mobile Logo",
     },
     {
         id: 3,
-        src: "../assets/logos/Microsoft.webp",
+        src: MicrosoftLogo,
         alt: "Microsoft Logo",
     },
     {
         id: 4,
-        src: "../assets/logos/Vice.webp",
+        src: ViceLogo,
         alt: "Vice Logo",
     },
     {
         id: 5,
-        src: "../assets/logos/Walmart.webp",
+        src: WalmartLogo,
         alt: "Walmart Logo",
     },
     {
         id: 6,
-        src: "../assets/logos/Chase.webp",
+        src: ChaseLogo,
         alt: "Chase Logo",
     },
     {
         id: 7,
-        src: "../assets/logos/Visa.webp",
+        src: VisaLogo,
         alt: "Visa Logo",
     },
     {
         id: 8,
-        src: "../assets/logos/Amazon.webp",
+        src: AmazonLogo,
         alt: "Amazon Logo",
     },
 ];
@@ -297,7 +323,7 @@ const testimonials = [
         description:
             "NoteFlow has completely transformed the way I manage my work notes. The AI-powered organization feature \
     makes it so easy to find what I need, even weeks after the fact.",
-        src: "../assets/headshots/img-7.webp",
+        src: Headshot7,
         name: "Emily Thompson",
         title: "Senior Manager",
     },
@@ -307,7 +333,7 @@ const testimonials = [
         description:
             "As a designer, I need a tool that helps me keep track of brainstorming sessions and project notes. NoteFlow’s \
     voice-to-text transcription is a game-changer!",
-        src: "../assets/headshots/img-3.webp",
+        src: Headshot3,
         name: "Michael Carter",
         title: "Product Designer",
     },
@@ -317,7 +343,7 @@ const testimonials = [
         description:
             "I love how NoteFlow integrates with tools like Google Drive and Slack. It makes collaboration with my team so \
     much smoother. The contextual reminders have helped me stay on top of critical deadlines.",
-        src: "../assets/headshots/img-9.webp",
+        src: Headshot9,
         name: "Sarah Lee",
         title: "Business Analyst",
     },
@@ -327,7 +353,7 @@ const testimonials = [
         description:
             "The smart organization of my notes is impressive. I used to waste time searching for information, but now \
     NoteFlow does the heavy lifting, automatically categorizing everything. It’s an indispensable part of my workflow.",
-        src: "../assets/headshots/img-4.webp",
+        src: Headshot4,
         name: "Jonathan Moore",
         title: "Software Engineer",
     },
@@ -337,8 +363,7 @@ const testimonials = [
         description:
             "NoteFlow has made managing multiple projects so much easier. I can quickly access and organize my notes, \
     and the contextual reminders keep me on track. It’s the best tool I’ve found for staying organized.",
-        src: "../assets/headshots/img-15.wbp",
-
+        src: Headshot15,
         name: "Rachel Foster",
         title: "Project Manager",
     },
@@ -348,7 +373,7 @@ const testimonials = [
         description:
             "As a startup founder, my days are packed with meetings and ideas. NoteFlow’s voice-to-text feature lets \
     me capture thoughts while I’m on the move. Plus, the cloud storage sync keeps everything safe and easily accessible.",
-        src: "../assets/headshots/img-5.webp",
+        src: Headshot5,
         name: "Daniel Harris",
         title: "Entrepreneur",
     },
@@ -358,7 +383,7 @@ const testimonials = [
         description:
             "I’ve tried many note-taking apps, but none compare to NoteFlow. The AI-driven categorization helps me keep my \
     content ideas organized and searchable, saving me hours every week. Highly recommended!",
-        src: "../assets/headshots/img-1.webp",
+        src: Headshot1,
         name: "Olivia Carter",
         title: "Content Strategist",
     },
@@ -368,7 +393,7 @@ const testimonials = [
         description:
             "The voice-to-text transcription is incredibly accurate and saves me so much time when documenting meetings. \
     Plus, I love how seamlessly it integrates with tools like Trello and Slack. NoteFlow is a must-have for anyone in design.",
-        src: "../assets/headshots/img-6.webp",
+        src: Headshot6,
         name: "Thomas Williams",
         title: "UX/UI Designer",
     },
@@ -378,7 +403,7 @@ const testimonials = [
         description:
             "I rely heavily on my notes during client calls and follow-ups. The ability to automatically receive reminders \
     based on my notes has made my follow-up process much smoother and more efficient. NoteFlow has been a game-changer!",
-        src: "../assets/headshots/img-8.webp",
+        src: Headshot8,
         name: "Jessica Gonzalez",
         title: "Sales Executive",
     },
@@ -388,7 +413,7 @@ const testimonials = [
         description:
             "I can’t say enough about how helpful NoteFlow’s integrations are. Syncing my notes with Google Drive and other apps \
     has streamlined my work processes. It’s helped me stay organized and efficient in an ever-changing environment.",
-        src: "../assets/headshots/img-13.webp",
+        src: Headshot13,
         name: "Aaron Mitchell",
         title: "Customer Support",
     },
@@ -398,7 +423,7 @@ const testimonials = [
         description:
             "NoteFlow has been a lifesaver for organizing meeting summaries. The AI organization \
     categorizes everything, so I no longer have to worry about sorting through piles of documents!",
-        src: "../assets/headshots/img-10.webp",
+        src: Headshot10,
         name: "Grace Stevens",
         title: "HR Manager",
     },
@@ -408,7 +433,7 @@ const testimonials = [
         description:
             "I’m always jotting down ideas and notes for various writing projects. The voice-to-text feature lets me capture my thoughts \
     while I’m out and about.",
-        src: "../assets/headshots/img-14.webp",
+        src: Headshot14,
         name: "Ben Turner",
         title: "Freelance Writer",
     },
@@ -418,7 +443,7 @@ const testimonials = [
         description:
             "With NoteFlow, I’m able to keep track of ideas, strategies, and feedback effortlessly. The contextual reminders are perfect \
     for ensuring I follow up on key tasks and deadlines. It’s become an essential part of my daily routine.",
-        src: "../assets/headshots/img-12.webp",
+        src: Headshot12,
         name: "Katherine Evans",
         title: "Marketing Director",
     },
@@ -428,7 +453,7 @@ const testimonials = [
         description:
             "As someone who juggles multiple responsibilities, NoteFlow keeps me organized without any hassle. The seamless integrations \
     with tools like Slack and Google Drive allow my team and I to stay in sync and work more efficiently.",
-        src: "../assets/headshots/img-15.webp",
+        src: Headshot15,
         name: "Lucas King",
         title: "CEO",
     },
@@ -438,7 +463,7 @@ const testimonials = [
         description:
             "NoteFlow's ability to capture and organize my notes in such a detailed yet easy-to-use way has made a huge difference \
     in my creative process. Whether I'm brainstorming or taking project notes, it’s my go-to app for staying organized.",
-        src: "../assets/headshots/img-2.webp",
+        src: Headshot2,
         name: "Natalie James",
         title: "Graphic Designer",
     },
@@ -496,6 +521,4 @@ export {
     testimonials,
     footerCols,
     features,
-
-    slideIn
 };

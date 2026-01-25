@@ -95,7 +95,6 @@ function QuestionCategoryBills({ setactiveCategory, activeCategory }) {
     </motion.div>
   );
 }
-
 function Questions({ activeCategory }) {
   const questions = frequentlyAskedQuestions.find(
     (item) => item.id == activeCategory
