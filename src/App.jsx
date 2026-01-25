@@ -4,7 +4,7 @@ import Footer from "./components/Footer";
 import Header from "./components/header/Header";
 import LogoSection from "./components/LogoSection";
 import Testimonials from "./components/Testimonials";
-import { ModalProvider } from "./contexts/ModalContext";
+import { ModalProvider } from "./contexts/ModalContext.jsx";
 
 export default function App() {
   return (
