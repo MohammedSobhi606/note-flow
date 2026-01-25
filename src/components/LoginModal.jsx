@@ -1,12 +1,35 @@
 import { XSquare } from "lucide-react";
-import { useContext } from "react";
+import { useContext, useEffect, useRef } from "react";
 import { ModalContext } from "../contexts/ModalContext";
+import { motion } from "motion/react";
+import { useOnClickOutside } from "../hooks/useClickOutside";
 
 export default function LoginModal() {
   const { setIsModalOpen } = useContext(ModalContext);
+  const modalRef = useRef(null);
+  function closeModal() {
+    setIsModalOpen(false);
+  }
+  useOnClickOutside(modalRef, closeModal);
+
   return (
-    <div className="fixed top-0 left-0 h-screen w-screen  bg-primary-600/40 backdrop-blur-sm grid place-items-center p-4">
-      <div className="container max-w-xl  rounded-lg grid md:grid-cols-2 grid-cols-1  z-10 shadow-lg  overflow-clip relative ">
+    <motion.div
+      initial={{ opacity: 0, y: 500 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ type: "tween", duration: 0.2 }}
+      className="fixed inset-0  bg-primary-600/40 backdrop-blur-sm grid place-items-center p-4"
+    >
+      <motion.div
+        initial={{ opacity: 0, scale: 0.5 }}
+        animate={{ opacity: 1, scale: 1 }}
+        transition={{
+          type: "spring",
+          duration: 0.5,
+          delay: 0.2,
+        }}
+        ref={modalRef}
+        className="container max-w-xl  rounded-lg grid md:grid-cols-2 grid-cols-1  z-10 shadow-lg  overflow-clip relative "
+      >
         <button
           onClick={() => {
             setIsModalOpen(false);
@@ -39,6 +62,7 @@ export default function LoginModal() {
                   placeholder="email"
                   className="rounded-full px-4 py-4 outline-none bg-primary-1000"
                   required
+                  autoFocus
                 />
               </div>
               {/* password */}
@@ -77,7 +101,7 @@ export default function LoginModal() {
             </div>
           </form>
         </div>
-      </div>
-    </div>
+      </motion.div>
+    </motion.div>
   );
 }

@@ -1,7 +1,7 @@
 import { createContext, useState } from "react";
 
 const MobileNavContext = createContext({
-  setIsMobileNavOpen: false,
+  IsMobileNavOpen: false,
   setIsMobileNavOpen: () => {},
 });
 

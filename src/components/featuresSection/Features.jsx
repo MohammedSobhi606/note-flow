@@ -1,20 +1,37 @@
 import { features } from "../../assets/content";
-
+import { motion } from "motion/react";
 export default function Features() {
   return (
     <section className=" bg-primary-1500  ">
-      <div className="wrapper flex flex-col  gap-28  container mx-auto sectionPadd">
+      <div className="wrapper flex flex-col  gap-28  max-w-7xl mx-auto sectionPadd">
         <HeadingFeat />
         {/*Smart Organization*/}
-        <div className="flex items-center justify-center lg:justify-between flex-wrap lg:flex-nowrap  gap-8 ">
+        <motion.div
+          layout
+          className="flex items-center justify-center lg:justify-between flex-wrap lg:flex-nowrap  gap-8 "
+        >
           {/* image */}
-          <div className="max-w-lg ">
+          <motion.div
+            initial={{
+              opacity: 0,
+              x: -100,
+              y: -20,
+            }}
+            whileInView={{
+              opacity: 1,
+              x: 0,
+              y: 0,
+              transition: { duration: 0.4, ease: "easeIn" },
+            }}
+            viewport={{ once: true }}
+            className="max-w-lg "
+          >
             <img
               src={features.SmartOrganization.imageSrc}
               alt={features.SmartOrganization.alt}
               className="object-cover max-h-120 "
             />
-          </div>
+          </motion.div>
           {/* content */}
           <div className="flex flex-col gap-8 text-primary-50 max-w-sm">
             <h2 className="text-5xl font-semibold">
@@ -24,7 +41,7 @@ export default function Features() {
               {features.SmartOrganization.description}
             </p>
           </div>
-        </div>
+        </motion.div>
         {/* Contextual Reminders */}
         <div className="flex items-center justify-center lg:justify-between flex-wrap lg:flex-nowrap gap-8 ">
           {/* content */}
@@ -37,13 +54,27 @@ export default function Features() {
             </p>
           </div>
           {/* image */}
-          <div className="max-w-lg ">
+          <motion.div
+            initial={{
+              opacity: 0,
+              x: 100,
+              y: 20,
+            }}
+            whileInView={{
+              opacity: 1,
+              x: 0,
+              y: 0,
+              transition: { duration: 0.4, ease: "easeIn" },
+            }}
+            viewport={{ once: true }}
+            className="max-w-lg "
+          >
             <img
               src={features.ContextualReminders.imageSrc}
               alt={features.SmartOrganization.alt}
               className="object-cover max-h-120  "
             />
-          </div>
+          </motion.div>
         </div>
       </div>
     </section>

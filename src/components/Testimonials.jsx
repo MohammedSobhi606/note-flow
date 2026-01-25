@@ -61,7 +61,10 @@ function TestimonialCard({ data }) {
   const unfilledStars = 5 - data.rating;
 
   return (
-    <div className="flex bg-primary-1300 p-8  flex-col gap-8 text-primary-50 rounded-lg max-w-64 h-fit ">
+    <div
+      key={data.id}
+      className="flex bg-primary-1300 p-8  flex-col gap-8 text-primary-50 rounded-lg max-w-64 h-fit "
+    >
       <div className="flex items-center space-x-1">
         {Array.from({ length: data.rating }).map((_) => (
           <Star className="size-5  fill-primary-50" />

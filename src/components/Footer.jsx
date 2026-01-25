@@ -1,8 +1,24 @@
 import { ActivityIcon } from "lucide-react";
 import React from "react";
 import { footerCols } from "../assets/content";
-
+import { motion } from "motion/react";
 export default function Footer() {
+  const animateLinks = {
+    initial: {
+      y: 20,
+      x: 20,
+      opacity: 0,
+    },
+    animate: {
+      y: 0,
+      x: 0,
+      opacity: 1,
+      transition: {
+        type: "tween",
+        ease: "easeIn",
+      },
+    },
+  };
   return (
     <footer className="bg-linear-to-b from-primary-1500 to-primary-1300  ">
       <div className="wrapper grid lg:grid-cols-3 gap-8   max-w-7xl mx-auto sectionPadd">
@@ -18,9 +34,16 @@ export default function Footer() {
             </h1>
           </a>
         </div>
-        <div className="lg:col-span-2 grid grid-cols-2 md:grid-cols-4 gap-8  text-primary-50 ">
+        <motion.div className="lg:col-span-2 grid grid-cols-2 md:grid-cols-4 gap-8  text-primary-50 ">
           {footerCols.map((item) => (
-            <ul className="grid space-y-2 w-fit ">
+            <motion.ul
+              key={item.id}
+              initial="initial"
+              whileInView="animate"
+              viewport={{ once: true }}
+              transition={{ staggerChildren: 0.1 }}
+              className="grid space-y-2 w-fit "
+            >
               <a
                 href="#"
                 className="font-semibold mb-6 text-xl hover:text-primary-300 "
@@ -28,16 +51,20 @@ export default function Footer() {
                 {item.category}
               </a>
               {item.links.map((link) => (
-                <li className="text-lg">
+                <motion.li
+                  key={link}
+                  variants={animateLinks}
+                  className="text-lg"
+                >
                   {" "}
                   <a href="#" className="hover:text-primary-300 ">
                     {link}
                   </a>
-                </li>
+                </motion.li>
               ))}
-            </ul>
+            </motion.ul>
           ))}
-        </div>
+        </motion.div>
       </div>
     </footer>
   );

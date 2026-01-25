@@ -34,7 +34,7 @@ export default function Navbar() {
       >
         <MenuIcon className="size-8" />
       </button>
-      {IsMobileNavOpen && <MobileNav />}
+      <MobileNav />
     </div>
   );
 }
