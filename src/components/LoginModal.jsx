@@ -1,6 +1,6 @@
 import { XSquare } from "lucide-react";
 import { useContext, useEffect, useRef } from "react";
-import { ModalContext } from "../contexts/ModalContext";
+import { ModalContext } from "../contexts/modalContext";
 import { motion } from "motion/react";
 import { useOnClickOutside } from "../hooks/useClickOutside";
 

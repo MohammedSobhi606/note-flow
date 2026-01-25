@@ -1,7 +1,7 @@
 import { useContext } from "react";
-import { ModalContext } from "../../contexts/ModalContext.jsx";
+import { ModalContext } from "../../contexts/modalContext.jsx";
 import LoginModal from "../LoginModal";
-import { MobileNavContext } from "../../contexts/MobileMenuContext.jsx";
+import { MobileNavContext } from "../../contexts/mobileMenuContext.jsx";
 
 export default function Actions() {
   const { IsModalOpen, setIsModalOpen } = useContext(ModalContext);
