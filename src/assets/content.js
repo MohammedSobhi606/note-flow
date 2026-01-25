@@ -27,7 +27,7 @@ import MicrosoftLogo from "../assets/logos/Microsoft.webp";
 import ViceLogo from "../assets/logos/Vice.webp";
 import WalmartLogo from "../assets/logos/Walmart.webp";
 import ChaseLogo from "../assets/logos/Chase.webp";
-import VisaLogo from "../assets/logos/Visa.webp";
+import VisaLogo from "../assets/logos/VISA.webp";
 import AmazonLogo from "../assets/logos/Amazon.webp";
 
 const navigationLinks = [
