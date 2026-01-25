@@ -487,28 +487,7 @@ const features = {
       from your notes and sends timely alerts to ensure nothing slips through the cracks.",
     },
 };
-const buttonAnimation = {
-    hover: { scale: 1.01, y: -5 },
-    tap: { scale: .9, y: 0, transition: { type: "spring", stiffness: 300, damping: 20 } }
-}
-const slideIn = (direction, type = 'spring', delay = .1, duration) => {
-    return {
-        hidden: {
-            x: direction === 'left' ? '-100%' : direction === 'right' ? '100%' : 0,
-            y: direction === 'up' ? '100%' : direction === 'down' ? '100%' : 0,
-        },
-        show: {
-            x: 0,
-            y: 0,
-            transition: {
-                type,
-                delay,
-                duration,
-                ease: 'easeOut',
-            }
-        }
-    };
-};
+
 export {
     navigationLinks,
     reviews,
