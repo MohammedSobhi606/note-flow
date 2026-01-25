@@ -1,6 +1,6 @@
 import { createContext, useState } from "react";
 
-const ModalContext = createContext({
+export const ModalContext = createContext({
   IsModalOpen: false,
   setIsModalOpen: () => {},
 });
