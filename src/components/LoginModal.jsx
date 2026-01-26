@@ -50,9 +50,9 @@ export default function LoginModal() {
         <div className="bg-primary-1500 text-primary-50 py-6 flex flex-col gap-4">
           <form action="">
             {/* inputs */}
-            <div className="grid gap-y-4 px-6">
+            <div className="flex flex-col gap-y-4 px-6">
               {/* email */}
-              <div className="grid gap-1">
+              <div className="flex flex-col gap-1">
                 <label htmlFor="email" className="select-none">
                   Email
                 </label>
@@ -66,7 +66,7 @@ export default function LoginModal() {
                 />
               </div>
               {/* password */}
-              <div className="grid gap-1">
+              <div className="flex flex-col gap-1">
                 <label htmlFor="password" className="select-none">
                   password
                 </label>
